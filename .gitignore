@@ -1,0 +1,4 @@
+fintech.db
+outputs/
+__pycache__/
+.env
