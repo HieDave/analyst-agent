@@ -1,0 +1,36 @@
+{
+  "model": "claude-haiku-5-5",
+  "time": "20261221_063507",
+  "rows": [
+    {
+      "id": "payroll_value_2025",
+      "category": "lookup",
+      "run": 1,
+      "passed": true,
+      "reason": "within tolerance",
+      "expected": 63484258.46,
+      "got": "63484258.46",
+      "steps": 4,
+      "tool_calls": 5,
+      "input_tokens": 6774,
+      "output_tokens": 1018,
+      "seconds": 6.9,
+      "full_answer": "Payroll moved about **$63.48 million** in 2025.\n\n- **Total:** $63,484,258.46 across 5,475 rows (365 days \u00d7 region/channel combinations), covering 2025-01-01 to 2025-12-31.\n- **Data checks:** Every day-region-channel key is unique, so there are no duplicate rows. Row values range from $1,395.68 to $58,679.22, with no sign of unit or currency errors.\n- **Monthly pattern:** Monthly totals run about $4.4M to $5.6M, with December at $6.82M, the highest month. That looks like a seasonal year-end peak, not a data error. I did not dig into its cause.\n- **Context:** Payroll is the second-smallest product by value in 2025, after Airtime and Data Bundles, and well behind P2P Transfers ($294.6M).\n\nANSWER: 63484258.46"
+    },
+    {
+      "id": "incident_start",
+      "category": "lookup",
+      "run": 1,
+      "passed": true,
+      "reason": "match",
+      "expected": "2026-10-08",
+      "got": "2026-10-08",
+      "steps": 3,
+      "tool_calls": 2,
+      "input_tokens": 3806,
+      "output_tokens": 304,
+      "seconds": 3.1,
+      "full_answer": "The Bulawayo POS gateway incident started on 8 October 2026. It is the only incident in the `incidents` table matching Bulawayo or POS gateway. It ran until 2026-10-22, and the description reads \"Merchant POS terminals intermittently offline.\"\n\nANSWER: 2026-10-08"
+    }
+  ]
+}

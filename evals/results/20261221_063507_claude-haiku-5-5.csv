@@ -1,0 +1,3 @@
+id,category,run,passed,reason,expected,got,steps,tool_calls,input_tokens,output_tokens,seconds
+payroll_value_2025,lookup,1,True,within tolerance,63484258.46,63484258.46,4,5,6774,1018,6.9
+incident_start,lookup,1,True,match,2026-10-08,2026-10-08,3,2,3806,304,3.1

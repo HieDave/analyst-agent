@@ -1,0 +1,14 @@
+id,category,run,passed,reason,expected,got,steps,tool_calls,input_tokens,output_tokens,seconds
+total_revenue_oct26,lookup,1,True,within tolerance,704465.09,704465.09,4,4,6729,1080,8.7
+merchant_bulawayo_oct26,lookup,1,True,within tolerance,22282.18,22282.18,4,6,6779,1140,16.4
+payroll_value_2025,lookup,1,False,APIConnectionError: Connection to api.anthropic.com failed: [Errno 11001] getaddrinfo failed,63484258.46,,0,0,0,0,50.9
+incident_start,lookup,1,False,APIConnectionError: Connection to api.anthropic.com failed: [Errno 11001] getaddrinfo failed,2026-10-08,,0,0,0,0,14.6
+top_product_2025,comparison,1,True,match,P2P Transfers,P2P Transfers,3,3,4241,645,5.5
+app_share_nov26,comparison,1,True,within tolerance,35.0,35.0004,4,3,5507,576,17.4
+airtime_share_nov26,comparison,1,True,within tolerance,30.33,30.33,3,2,3801,747,14.1
+dec_vs_nov_2025,trend,1,True,within tolerance,25.34,25.34,4,4,6364,1242,7.5
+fastest_growing_product,trend,1,True,match,Data Bundles,Data Bundles,4,4,8347,1815,9.7
+merchant_dip_region,diagnosis,1,True,match,Bulawayo,Bulawayo,3,4,4837,1164,7.6
+outage_daily_txns,diagnosis,1,True,within tolerance,1133.07,1133.07,4,4,9162,1323,7.7
+future_month,refusal,1,True,correctly refused,NONE,NONE,3,2,3850,377,3.5
+missing_metric,refusal,1,True,correctly refused,NONE,NONE,3,3,7817,711,5.8
